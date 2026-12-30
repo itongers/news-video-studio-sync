@@ -1,0 +1,42 @@
+# 严禁同步大体积音视频与工程源包
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+*.ogg
+*.psd
+*.ai
+*.aep
+*.prproj
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# 严禁同步环境变量、密钥、Cookie 与本地凭据
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*token*
+*cookie*
+*.local.json
+.local/
+
+# 系统与临时缓存文件
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+node_modules/

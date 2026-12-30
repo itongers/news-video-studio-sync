@@ -1,0 +1,91 @@
+{
+  "version": "character-anchors-v1",
+  "updatedAt": "2026-12-30",
+  "sourceLock": "character-lock.json",
+  "promptRule": "请严格以基准锚点图为参考，保持脸型、五官、发型、猫耳/像素故障羊角、3.5头身半Q赛璐璐画风与细白边完全不变；封面生图仅锁定长相与画风，动作、姿势、构图和表情按封面创意自由重新设计。",
+  "plannedAdditions": [
+    {
+      "character": "桌面黑猫（方案 B 贴纸前景层）",
+      "plannedFiles": [
+        "cat_idle.png",
+        "cat_sideeye.png",
+        "cat_paw.png"
+      ],
+      "status": "待本机 Gemini CLI 密钥就绪后生成并同步入库"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "bagu_master_base",
+      "character": "巴咕",
+      "alias": "故障羊",
+      "role": "hostA",
+      "type": "master_base",
+      "file": "glitch_sheep_master_base.png",
+      "dimensions": "1024x1024",
+      "colorMode": "RGB",
+      "sizeBytes": 1014681,
+      "sizeKB": 990.9,
+      "sha256": "30ef8b0d10da65e181622b1edc930d59d9ace82152bbe90fa68d2c2726a1624b",
+      "usage": "巴咕（故障羊）3.5头身半Q赛璐璐基准定妆原图，用于锁定脸型、五官、像素故障羊角、画风与细白边；封面生图仅锁人物长相与画风，动作/表情/构图按创意自由重设。",
+      "preview": {
+        "file": "glitch_sheep_master_base_preview.jpg",
+        "dimensions": "1024x1024",
+        "sizeBytes": 131368,
+        "sizeKB": 128.3,
+        "format": "JPEG (quality=88, progressive)",
+        "note": "原图体积超过 1MB（1,000,000 字节），此轻量预览版保持 1024x1024 分辨率且体积 <300KB，适合移动端与云端 Agent 快速加载。"
+      }
+    },
+    {
+      "id": "bagu_head_anchor",
+      "character": "巴咕",
+      "alias": "故障羊",
+      "role": "hostA",
+      "type": "head_anchor",
+      "file": "glitch_sheep_head_anchor.png",
+      "dimensions": "512x512",
+      "colorMode": "RGBA",
+      "sizeBytes": 195692,
+      "sizeKB": 191.1,
+      "sha256": "e8f6db668bafb0a0fd141b58d937a15db2ad46a7b3aed012b56adce4f5bcb78a",
+      "usage": "巴咕（故障羊）0°正面纯头像透明锚点，用于头像/特写/表情差分与多视角五官防跑偏。"
+    },
+    {
+      "id": "luoding_master_base",
+      "character": "洛叮（含黑猫）",
+      "alias": "加载猫",
+      "role": "hostB",
+      "type": "master_base",
+      "file": "loading_cat_master_base.png",
+      "dimensions": "1024x1024",
+      "colorMode": "RGB",
+      "sizeBytes": 1035105,
+      "sizeKB": 1010.8,
+      "sha256": "11b8d4e697a8523dfb7c9df19071df8fc2aec0f31307c3bbec5f1ccc434094c1",
+      "usage": "洛叮（加载猫）怀抱黑猫的3.5头身半Q赛璐璐基准定妆原图，同时锁定洛叮（猫耳、荧光绿挑染、加载环）与标志性额头加载环黑猫的外形与画风。",
+      "preview": {
+        "file": "loading_cat_master_base_preview.jpg",
+        "dimensions": "1024x1024",
+        "sizeBytes": 130060,
+        "sizeKB": 127.0,
+        "format": "JPEG (quality=88, progressive)",
+        "note": "原图体积超过 1MB（1,000,000 字节），此轻量预览版保持 1024x1024 分辨率且体积 <300KB，适合移动端与云端 Agent 快速加载。"
+      }
+    },
+    {
+      "id": "luoding_head_anchor",
+      "character": "洛叮",
+      "alias": "加载猫",
+      "role": "hostB",
+      "type": "head_anchor",
+      "file": "loading_cat_head_anchor.png",
+      "dimensions": "512x512",
+      "colorMode": "RGBA",
+      "sizeBytes": 284831,
+      "sizeKB": 278.2,
+      "sha256": "53c53f3bd0deb1f6a1f8d9d3735266b81f9717b887a4ed253220c61298ef588c",
+      "usage": "洛叮（加载猫）0°正面纯头像透明锚点，用于头像/特写/表情差分与多视角五官防跑偏。"
+    }
+  ]
+}
