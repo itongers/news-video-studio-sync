@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T04:39:01.517Z",
+  "episodes": [
+    {
+      "episodeId": "ep02-ai-turning-points",
+      "episodeTag": "EP.02 · 三大拐点",
+      "bvid": "BV1NU2MzvEjw",
+      "title": "DeepSeek 杀疯、OpenAI 收口？4 分钟看懂 2027 AI 省钱与换电脑避坑指南",
+      "partition": "科技 → 计算机技术",
+      "tags": [
+        "上B站看播客",
+        "DeepSeek",
+        "OpenAI",
+        "AI Agent",
+        "开源模型",
+        "人工智能",
+        "AI工具",
+        "科技资讯",
+        "电脑选购",
+        "咩喵情报局"
+      ],
+      "publishedAt": "2026-12-29T11:53:03.000Z",
+      "lastSyncedAt": "2026-12-30T04:39:01.517Z",
+      "metrics": {
+        "views": 19,
+        "impressions": null,
+        "ctr": null,
+        "completionRate": 0,
+        "avgWatchSec": null,
+        "fansRatio": null,
+        "likes": 4,
+        "coins": 2,
+        "favorites": 1,
+        "shares": 0,
+        "replies": 0,
+        "danmaku": 0,
+        "likeRate": 21.05,
+        "coinRate": 10.53,
+        "favRate": 5.26,
+        "interactRate": 36.84
+      },
+      "diagnosis": "2026-12-30 上午已完成全量抢救替换上线（新标题+V3极简真Logo 16:9/4:3双封面+上B站看播客10标签+新简介），待 T+24h 复查公域 CTR 回升情况。",
+      "snapshots": [
+        {
+          "syncedAt": "2026-12-30T01:27:17.518Z",
+          "views": 15,
+          "impressions": null,
+          "ctr": null,
+          "completionRate": 0,
+          "likes": 3,
+          "coins": 2,
+          "favorites": 1
+        },
+        {
+          "syncedAt": "2026-12-30T04:39:01.517Z",
+          "views": 19,
+          "impressions": null,
+          "ctr": null,
+          "completionRate": 0,
+          "likes": 4,
+          "coins": 2,
+          "favorites": 1,
+          "note": "V3封面/新标题/新简介/新标签已替换上线"
+        }
+      ]
+    },
+    {
+      "episodeId": "ep01-dec2026-ai-models",
+      "episodeTag": "EP.01 · 12月四大模型",
+      "bvid": "BV1qw2Ez2EP3",
+      "title": "GPT、Claude、Gemini、DeepSeek 怎么选？4 分钟看懂 12 月 AI 大更新",
+      "partition": "科技 → 计算机技术",
+      "tags": [
+        "AI",
+        "人工智能",
+        "大模型",
+        "GPT",
+        "Claude",
+        "Gemini",
+        "DeepSeek",
+        "科技资讯",
+        "AI资讯速报",
+        "咩喵情报局"
+      ],
+      "publishedAt": "2026-12-27T14:53:50.000Z",
+      "lastSyncedAt": "2026-12-30T01:27:17.518Z",
+      "metrics": {
+        "views": 133,
+        "impressions": null,
+        "ctr": null,
+        "completionRate": 29.24,
+        "avgWatchSec": null,
+        "fansRatio": null,
+        "likes": 10,
+        "coins": 10,
+        "favorites": 6,
+        "shares": 3,
+        "replies": 6,
+        "danmaku": 0,
+        "likeRate": 7.52,
+        "coinRate": 7.52,
+        "favRate": 4.51,
+        "interactRate": 26.32
+      },
+      "diagnosis": "首期发布后反馈封面点击偏低，二期已针对性升级为自由动态故事构图与强冲突主标题。",
+      "snapshots": [
+        {
+          "syncedAt": "2026-12-30T01:27:17.518Z",
+          "views": 133,
+          "impressions": null,
+          "ctr": null,
+          "completionRate": 29.24,
+          "likes": 10,
+          "coins": 10,
+          "favorites": 6
+        }
+      ]
+    }
+  ]
+}

@@ -12,7 +12,12 @@
 sync/
 ├── README.md                  # 项目固定规范摘要与协作约定（本文件）
 ├── HANDOFF.md                 # 当期实时交接卡（严格 ≤ 100 行，每次变更必更新）
+├── SCHEDULE.md                # 唯一排期基准（EP01～EP10 动态滚动排期与校准触发器）
+├── analytics/
+│   └── bilibili_summary.json  # B 站往期脱敏复盘数据（仅含标题、发布时间、播放/互动/完播等指标）
 ├── episodes/
+│   ├── ep01_script.md         # EP01 最终定稿口播台本
+│   ├── ep02_script.md         # EP02 最终定稿口播台本
 │   └── ep03_storyboard.md     # 当期已定稿 12 镜分镜 + 四级素材池采集清单及进度
 └── anchors/
     ├── manifest.json          # 角色锚点图索引（角色、文件名、原图/轻量版、用途）
