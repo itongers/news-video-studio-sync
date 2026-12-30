@@ -63,25 +63,25 @@
 ## 五、四级素材池采集清单与当前实际进度
 
 > **本地存放目录**：`G:\Antigravity\视频工作流\assets\media\ep03\`  
-> **当前实扫结果（2026-12-30）**：目录内仅有 `EP03-素材采集清单.md`（6,182 字节），**实际媒体文件 0 / 8 必选（+ 0 / 1 可选）**。
+> **当前实扫结果（2026-12-30）**：**8 / 8 必选公开素材已全量免登录直采入库**（0 家触发登录墙降级），可选加分 0 / 1。
 
-### A. 官方公开 Demo 视频片段（4 段 · 8～12 秒 · 1920×1080 30/60fps MP4）
+### A. 官方公开 Demo 视频片段（4 段 · 8～12 秒 · 1920×1080 30fps H.264 MP4）
 
-| 状态 | 文件名 | 对应镜号 | 采集来源与挑选重点 |
+| 状态 | 文件名 | 对应镜号 | 采集来源与实测规格 |
 | :--- | :--- | :--- | :--- |
-| `[ ] 待采集` | `demo_01_kling.mp4` | 镜 4 | 可灵官网广场 / 官方发布页（`klingai.com` / `app.klingai.com/cn/`）；挑复杂物理动作/大运镜连贯样片 |
-| `[ ] 待采集` | `demo_02_seedance.mp4` | 镜 6 前半 | ByteDance Seed / 即梦 AI 广场（`jimeng.jianying.com`）；挑多镜头连贯调度 / 多主体交互样片 |
-| `[ ] 待采集` | `demo_03_happywan.mp4` | 镜 6 后半 | HappyWan 体验页（`happywan.cn`）/ 阿里云百炼公告页；挑同角色跨场景一致（多模态参考）或长镜头口播样片 |
-| `[ ] 待采集` | `demo_04_veo31.mp4` | 镜 8 | Google DeepMind Veo 官方页（`deepmind.google/models/veo/`）；挑带环境音/人声/光影电影感极强样片 |
+| `[x] 已采集` | `demo_01_kling.mp4` | 镜 4 | `klingai.com/global/` 官方 Kling 4.5 样片（`9.97s`，`1920×1080` 30fps，5.79 MB） |
+| `[x] 已采集` | `demo_02_seedance.mp4` | 镜 6 前半 | `seed.bytedance.com/en/seedance` 官方样片（`8.03s`，`1920×1080` 30fps，4.26 MB） |
+| `[x] 已采集` | `demo_03_happywan.mp4` | 镜 6 后半 | `happywan.cn` 官方样片（`10.00s`，`1920×1080` 30fps 含 AAC，5.91 MB） |
+| `[x] 已采集` | `demo_04_veo31.mp4` | 镜 8 | `deepmind.google/models/veo/` 官方样片（`10.00s`，`1920×1080` 30fps 含原声 AAC，10.08 MB） |
 
-### B. 官网一手定价/参数截图（4 张 · 16:9 清晰 PNG · 浏览器 125%～150% 缩放、宽 ≥ 1600px）
+### B. 官网一手定价/参数截图（4 张 · 1920×1080 16:9 清晰 PNG）
 
-| 状态 | 文件名 | 对应镜号 | 采集页面与红框高亮重点 |
+| 状态 | 文件名 | 对应镜号 | 采集页面与实测内容 |
 | :--- | :--- | :--- | :--- |
-| `[ ] 待采集` | `shot_01_kling_pricing.png` | 镜 5 | 可灵官网会员与灵感值/480P 样片模式界面；圈出「每日免费灵感值」与「480P 样片/草稿模式省积分」 |
-| `[ ] 待采集` | `shot_02_seedance_pricing.png` | 镜 7 | 火山引擎方舟视频生成模型计费文档（`volcengine.com`）；圈出「纯生成 46 元/百万 tokens（约 1 元/秒）」与「含视频输入 28 元/百万 tokens」 |
-| `[ ] 待采集` | `shot_03_happywan_pricing.png` | 镜 7 | 阿里云百炼 HappyWan 定价与功能页（`bailian.console.aliyun.com` / `happywan.cn`）；圈出「单次最长 45 秒 / 70 个参考输入」与「480P 0.3 元/秒 · 1080P 1.2 元/秒」 |
-| `[ ] 待采集` | `shot_04_veo31_pricing.png` | 镜 9 | Google Gemini API 官方定价页（`ai.google.dev/gemini-api/docs/pricing`）；圈出「Veo 3.1 Standard $0.40/秒（≈2.9 元/秒）」与「Fast $0.10–$0.12/秒」价差 |
+| `[x] 已采集` | `shot_01_kling_pricing.png` | 镜 5 | `klingai.com/document-api/pricing/base/video`（含 Kling 4.5 Preview 样片模式 480p 0.4积分/秒、1080p 1.5积分/秒） |
+| `[x] 已采集` | `shot_02_seedance_pricing.png` | 镜 7 | `docs.volcengine.com/docs/ark/model-pricing?lang=zh`（含 Doubao-Seedance-2.x 按 token 单价表：46/28 元及 2.6/2.5/2.0-mini） |
+| `[x] 已采集` | `shot_03_happywan_pricing.png` | 镜 7 | `help.aliyun.com/zh/model-studio/model-pricing`（含 HappyWan-视频生成：480P 0.3 / 720P 0.6 / 1080P 1.2 元/秒） |
+| `[x] 已采集` | `shot_04_veo31_pricing.png` | 镜 9 | `cloud.google.com/model-garden/pricing`（含 Veo 3.1 $0.40/4K $0.60、Fast $0.10–$0.12、轻量版 $0.05–$0.08） |
 
 ### C. 可选 0 成本加分素材（1 段 · 5 秒 MP4）
 
