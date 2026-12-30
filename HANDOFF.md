@@ -13,7 +13,7 @@
 - **正式选题**：《AI 视频长片直出大混战：可灵 4.5、Seedance 2.x、阿里 HappyWan、Google Veo 3.1 怎么选？》
 - **主推标题**：`可灵 4.5、Seedance 2.6、Veo 3.1 实测对比：AI 视频长片直出谁最能打？`
 - **备选标题**：`单次直出 45 秒带原声！可灵 4.5、Seedance、HappyWan、Veo 3.1 真实能力与成本拆解`
-- **当前状态**：**进入最终装配冲刺阶段**——① `8/8` 必选公开素材已全量入库；② 工作台黑猫前景层 + `media_showcase` 红框/静音裁剪已构建验收通过；③ **方案 B 黑猫 3 张透明贴纸（`cat_idle` / `cat_sideeye` / `cat_paw`）与 EP03 16:9 封面（主标「AI拍片谁最强？」）已由 Gemini 生成并获蔡岱安确认**；④ **12 镜完整逐句口播台本（约 710 字）已定稿**。
+- **当前状态**：**已完成配音与工作台全量装配，待预览验收后导出成片**——① `8/8` 必选公开素材已全量入库；② 工作台黑猫前景层 + `media_showcase` 红框/静音裁剪已验收；③ 方案 B 黑猫 3 张透明贴纸（`cat_idle` / `cat_sideeye` / `cat_paw`）与 EP03 16:9 封面（`cover_ep03_16x9.jpg`）已入库；④ 已严格按 `voice-lock.json` 通过本机 IndexTTS2 逐句合成 19 镜（对应 12 场）自然语速 WAV/MP3（总时长 `153.82s` / 2 分 34 秒，零 `atempo` 拉伸，镜 8 巴咕句尾精确预留 `2000ms` 原声窗 `[6.25s, 8.27s]`）；⑤ 工作台 `ep03-ai-video-longform-battle` 工程已装配并通过 `lint_episode.mjs`（0 errors）及全量素材/音频 HTTP 200 自检（未擅自导出成片）。
 
 ## 3. 既定硬规则（不可突破）
 
@@ -31,8 +31,9 @@
 | 黑猫贴纸 | `assets/props/black-cat/`：`cat_idle.png` / `cat_sideeye.png` / `cat_paw.png` | 镜 11 / 镜 1（`slide_away`） / 镜 12（`paw_slap`） | `[x] 已入库` |
 | EP03 封面 | `assets/media/ep03/cover_ep03_16x9.jpg`（主标「AI拍片谁最强？」+ 4 家药丸标） | 16:9 已入库；4:3 首页版待补 | `[x] 16:9 已入库 / [ ] 4:3 待出` |
 
-## 5. 下一步施工清单（Antigravity 接棒）
+## 5. 下一步施工清单（待蔡岱安预览拍板）
 
-1. 推送 `sync/` 目录最新变更到 `itongers/news-video-studio-sync`，并将根目录 `视频排期表.md` 同步到 Mira 文档 `mirasim://doc/fc6ae4b253`。
-2. 按 `sync/episodes/ep03_script.md` 调用本机 IndexTTS2（`http://127.0.0.1:7860/`，严格锁 `voice-lock.json`）逐句合成 WAV，**镜 8 巴咕句尾预留 `2000ms` 放开 `demo_04_veo31.mp4` 原声**。
-3. 在工作台（`http://127.0.0.1:5178/`）装配 `ep03` 工程，配置 4 张定价图 `highlightBoxes` 与角标来源、绑定 `assets/props/black-cat/` 下的黑猫贴纸动作，预览验收后导出成片并冲刺 `2027-01-02 18:00` 抢发。
+1. `[x]` 已推送 `sync/` 目录最新变更到 `itongers/news-video-studio-sync`，并将根目录 `视频排期表.md` 同步到 Mira 文档 `mirasim://doc/fc6ae4b253`。
+2. `[x]` 已按 `sync/episodes/ep03_script.md` 调用本机 IndexTTS2（`http://127.0.0.1:7860/`，严格锁 `voice-lock.json`，零 `atempo` 拉伸）逐句合成 19 句 WAV/MP3，镜 8 巴咕句尾精确留足 `2000ms` 给 `demo_04_veo31.mp4` 放开原声（`[6.25s, 8.27s]`）。
+3. `[x]` 已在工作台（`http://127.0.0.1:5178/`）装配 `ep03-ai-video-longform-battle` 工程，绑定 4 段 Demo（`demo_01`～`demo_03` 静音、`demo_04` 镜 8 原声窗）、4 张定价图 `highlightBoxes` 暖调红框与 `sourceTag` 角标、以及 `assets/props/black-cat/` 黑猫贴纸动作（镜 1 `slide_away`、镜 11 `idle`、镜 12 `paw_slap` 拍黑并保留巴咕画外音），并通过 `lint_episode.mjs` 与 HTTP 200 预览自检。
+4. `[ ]` **待办**：蔡岱安在 `http://127.0.0.1:5178/` 预览确认画面/红框/原声窗/黑猫动效 → 补出 EP03 4:3 首页封面 → 导出 1080p 成片冲刺 `2027-01-02 18:00` 元旦档抢发。
